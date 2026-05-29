@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1780069956597",
+    "name": "arun kumar",
+    "email": "arun@12.gmail.com",
+    "category": "General",
+    "rating": 3,
+    "message": "hi",
+    "createdAt": "2026-05-29T15:52:36.597Z"
+  },
+  {
+    "id": "1",
+    "name": "Sarah Connor",
+    "email": "sarah.c@cyberdyne.com",
+    "category": "Feature Request",
+    "rating": 5,
+    "message": "The interactive dashboard is incredible! I would love to see a feature for exporting analytics reports to PDF in the future.",
+    "createdAt": "2026-05-29T10:30:00.000Z"
+  },
+  {
+    "id": "2",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "category": "Bug Report",
+    "rating": 3,
+    "message": "Found a minor bug where the dark mode toggle takes a split second to apply on initial page load. Other than that, everything is super smooth!",
+    "createdAt": "2026-05-29T11:45:00.000Z"
+  },
+  {
+    "id": "3",
+    "name": "Alex Mercer",
+    "email": "alex.m@gentek.org",
+    "category": "General",
+    "rating": 4,
+    "message": "The speed and performance of this application are unmatched. The UI design is extremely clean and feels very modern. Kudos to the team!",
+    "createdAt": "2026-05-29T14:15:00.000Z"
+  }
+]
